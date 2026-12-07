@@ -22,8 +22,8 @@ Renomme chaque dossier de jeu avec le **nom exact du fichier `.cue`** qu'il cont
 
 | Système | Téléchargement | Contenu |
 |---|---|---|
-| 🪟 Windows | [**⬇ PS1_Renommer_dossiers_Windows.zip**](downloads/PS1_Renommer_dossiers_Windows.zip?raw=true) | `.bat` |
-| 🍎 Mac / Linux | [**⬇ PS1_Renommer_dossiers_Mac.zip**](downloads/PS1_Renommer_dossiers_Mac.zip?raw=true) | `.command` |
+| 🪟 Windows | [**⬇ PS1_Renommer_dossiers.bat**](windows/PS1_Renommer_dossiers.bat?raw=true) | script Windows |
+| 🍎 Mac / Linux | [**⬇ PS1_Renommer_dossiers.command**](mac/PS1_Renommer_dossiers.command?raw=true) | script Mac (voir `chmod +x` ci-dessous) |
 
 ## Fonctionnalités
 
