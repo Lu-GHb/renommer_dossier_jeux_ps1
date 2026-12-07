@@ -6,7 +6,7 @@
 
 Renomme chaque dossier de jeu avec le **nom exact du fichier `.cue`** qu'il contient. Complément de [PS1 Fusion bin](https://github.com/Lu-GHb/fusion-bin-ps1-games).
 
-🌐 **Page de téléchargement :** https://lu-ghb.github.io/rename-folders-ps1-games/
+🌐 **Page de téléchargement :** https://lu-ghb.github.io/renommer_dossier_jeux_ps1/
 
 ## Index
 
